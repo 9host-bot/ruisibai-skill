@@ -16,3 +16,7 @@ venv/
 .topics.json
 .user.json
 .pat.txt
+
+# local design build files
+.fonts/
+assets/_make_assets.py
